@@ -97,7 +97,7 @@ convergence_analysis
 
 ### Root Findings
 
-![Root Finding](results/root_findings.png)
+![Root Finding](results/root-findings.png)
 
 ### Numerical Integration
 
