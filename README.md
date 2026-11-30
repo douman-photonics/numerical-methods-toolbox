@@ -35,15 +35,15 @@ The implementations are developed in MATLAB and include representative algorithm
 
 The convergence properties of Euler, Heun, and RK4 methods are examined using the following initial-value problem:
 
-\[
+$$
 \frac{dy}{dt}=-2y,\qquad y(0)=1,\qquad 0\leq t\leq 2
-\]
+$$
 
 The analytical solution is:
 
-\[
+$$
 y(t)=e^{-2t}
-\]
+$$
 
 The absolute error is evaluated for different numbers of integration steps. The observed convergence orders approach the theoretical values as the step size decreases.
 
