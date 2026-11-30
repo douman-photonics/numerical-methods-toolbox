@@ -63,7 +63,7 @@ numerical-methods-toolbox/
 │   ├── numerical_methods_toolbox.m
 │   └── convergence_analysis.m
 ├── results/
-│   ├── root_findings.png
+│   ├── root-findings.png
 │   ├── numerical_integration.png
 │   ├── ode_solvers.png
 │   └── convergence_analysis.png
