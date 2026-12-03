@@ -2,31 +2,33 @@
 
 A MATLAB-based collection of classical numerical algorithms for scientific computing, numerical analysis, and engineering applications.
 
-**Version:** 1.1
-
 ## Overview
 
 This project implements and evaluates fundamental numerical methods for solving mathematical problems. The main focus is on numerical accuracy, computational performance, and convergence behavior.
 
-The implementations are developed in MATLAB and include representative algorithms for root findings, numerical integration, numerical differentiation, and ordinary differential equations.
+The implementations are developed in MATLAB and include representative algorithms for root finding, numerical integration, numerical differentiation, and ordinary differential equations.
 
 ## Implemented Methods
 
-### 1. Root Findings
+### 1. Root Finding
+
 - Bisection Method
 - Newton-Raphson Method
 - Secant Method
 
 ### 2. Numerical Integration
+
 - Trapezoidal Rule
 - Simpson's 1/3 Rule
 
 ### 3. Numerical Differentiation
+
 - Forward Difference
 - Backward Difference
 - Central Difference
 
 ### 4. Ordinary Differential Equations (ODEs)
+
 - Euler Method
 - Heun Method
 - Fourth-Order Runge-Kutta (RK4)
@@ -95,21 +97,29 @@ convergence_analysis
 
 ## Results
 
-### Root Findings
+### Root Finding
 
-![Root Finding](results/root-findings.png)
+<p align="center">
+  <img src="results/root-findings.png" width="400">
+</p>
 
 ### Numerical Integration
 
-![Numerical Integration](results/numerical_integration.png)
+<p align="center">
+  <img src="results/numerical_integration.png" width="400">
+</p>
 
 ### ODE Solvers
 
-![ODE Solvers](results/ode_solvers.png)
+<p align="center">
+  <img src="results/ode_solvers.png" width="400">
+</p>
 
 ### Convergence Analysis
 
-![Convergence Analysis](results/convergence_analysis.png)
+<p align="center">
+  <img src="results/convergence_analysis.png" width="400">
+</p>
 
 ## Author
 
