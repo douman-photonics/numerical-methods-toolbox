@@ -129,6 +129,12 @@ University of Tabriz
 
 Research Interests: Photonic Crystals, Nonlinear Optics, Excitonic Physics, and Scientific Computing.
 
+## References
+
+1. Chapra, S. C., & Canale, R. P. (2021). *Numerical Methods for Engineers* (8th ed.). McGraw-Hill Education.
+
+2. Burden, R. L., Faires, J. D., & Burden, A. M. (2015). *Numerical Analysis* (10th ed.). Cengage Learning.
+
 ## License
 
 This project is intended for educational and research purposes.
