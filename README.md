@@ -49,11 +49,11 @@ $$
 
 The absolute error is evaluated for different numbers of integration steps. The observed convergence orders approach the theoretical values as the step size decreases.
 
-| Method | Theoretical Order | Mean Observed Order |
+| $$Method$$ | $$Theoretical Order$$ | $$Mean Observed Order$$ |
 |:---|:---:|:---:|
-| Euler | 1 | 0.9500 |
-| Heun | 2 | 2.1035 |
-| RK4 | 4 | 4.0938 |
+| $$Euler$$ | $$1$$ | $$0.9500$$ |
+| $$Heun$$ | $$2$$ | $$2.1035$$ |
+| $$RK4$$ | $$4$$ | $$4.0938$$ |
 
 These results are consistent with the expected convergence rates of the three numerical methods.
 
